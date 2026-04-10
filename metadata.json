@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Blood Connect",
+  "description": "A life-saving mobile-first application to connect blood donors with those in need. Features real-time search, donor tracking, and emergency requests.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
